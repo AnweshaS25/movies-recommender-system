@@ -1,5 +1,3 @@
-Built a content-based movie recommendation system using Python and Machine Learning. The system suggests similar movies based on user selection by computing similarity scores using cosine similarity.
-
 What I Did:
 
 1) Collected and preprocessed movie dataset
